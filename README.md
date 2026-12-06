@@ -32,3 +32,7 @@ The Netflix dataset was loaded and explored using Python in Google Colab. Column
 
 ## Author
 Nimmy Rose
+
+## Dashboard Preview
+
+![Netflix Content Analytics Dashboard](Screenshot%20(124).png)
